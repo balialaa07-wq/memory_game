@@ -7,6 +7,7 @@ A memory game built with Arduino. The player watches a sequence of LEDs and a bu
 - LEDs
 - Resistors
 - Buzzer
+- Push Buttons
 - Breadboard
 - Jumper wires
 
